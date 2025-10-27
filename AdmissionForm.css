@@ -1,0 +1,85 @@
+.admission-form-container {
+    width: 85%;
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, #f0f8ff, #e6f2ff);
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+.form-title {
+    text-align: center;
+    color: #003366;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+.form-section {
+    border: 1px solid #004d99;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 25px;
+    background-color: #ffffff;
+}
+.form-section legend {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #004d99;
+    padding: 0 12px;
+}
+
+.form-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    flex: 1;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    flex: 2;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+.form-group-checkbox {
+    display: flex;
+    align-items: center;
+}
+.form-group-checkbox input {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.submit-button:hover {
+    background: linear-gradient(90deg, #0056b3, #003d80);
+    transform: scale(1.02);
+}
+
